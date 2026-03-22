@@ -1,0 +1,5 @@
+.antigravity-highlight {
+  /* Inline styles are applied via content.js for dynamic contrast detection */
+  border-radius: 2px;
+  transition: background-color 0.2s ease;
+}
